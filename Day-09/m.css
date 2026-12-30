@@ -1,0 +1,25 @@
+
+span{
+    color: greenyellow;
+    height: 300px;
+    width: 500px;
+     padding: 40px;  
+    margin: 20px;
+    display: block;
+}
+/* *{
+    margin: 0px;
+    padding: 0px;
+} */
+
+h1{
+    background-color: aqua;
+    padding: 20px;
+    height: 200px;
+    width: 300px;
+    display: inline;
+}
+h2{
+    background-color: brown;
+    display: inline-block;
+}

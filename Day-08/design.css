@@ -1,4 +1,29 @@
-/* class based selection*/
-#first{
-    background-color: gold;
+/* /* h1 , .hello , #first{
+    background-color: blueviolet;
+
+} */
+
+ /* h1{
+    background-color: rgba(0, 255, 153, 0.396);
+ }
+ h2{
+    background-color: hsla(191, 50%, 50%, 0.633);
+ }  */
+   /* h1{
+    background-color: #639747;
+   } */
+
+   /* font */
+  /
+   h2{
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
 }
+
+   }
+   /* li{
+    /* font-size: 5vh; */
+    font-size: 50%;
+   } */

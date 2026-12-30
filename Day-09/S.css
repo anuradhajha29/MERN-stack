@@ -1,0 +1,40 @@
+
+h1{
+    background-color: coral;
+    /* height: 100px; */
+    width: 300px;
+
+    /* border-width: 10px;
+    border-style: solid;
+    border-color: pink;
+       */
+    border: 10px solid pink;
+    padding: 10px;
+    margin: 40px;
+
+}
+h2{
+    background-color: cyan;
+    border-top: 10px solid pink;
+    border-right: 5px solid orangered;
+    padding-top: 20px;
+    padding-left: 15px;
+    padding-right: 5px;
+    padding-bottom: 10px;
+    margin: 35px;
+}
+#go{
+    background-color: aqua;
+    border: 10px solid orange;
+    padding: 10px 20px 30px 40px;
+    margin: 10px 20px 30px 40px;
+}
+#to{
+    background-color: skyblue;
+    border: 10px solid pink;
+    padding: 20px 40px;
+    margin-top: 50px;
+    margin-right: 40px;
+    margin-bottom: 20px;
+    margin-left: 30px;
+}
