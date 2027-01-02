@@ -1,0 +1,36 @@
+.container{
+    background-color: brown;
+    height: 400px;
+    display: flex;
+    flex-direction: row;
+     justify-content: center; 
+    align-items: center;
+    flex-wrap: wrap;
+    
+}
+
+/* justify content aapke main axis k around kam krta h  */
+/* main axis aapka flex ka direction decide krega or uska opp cross axis hota h */
+/* align items work around cross axis */
+.box{
+    height: 100px;
+    width: 100px;
+    margin: 5px;
+}
+.first{
+    background-color: yellow;
+    flex-grow: 1;
+}
+.second{
+    background-color: pink;
+    flex-grow: 2;
+}
+.third{
+    background-color: aqua;
+    flex-shrink: 3;
+}
+.fourth{
+    background-color: antiquewhite;
+    flex-basis: 200px;
+    align-self: start;
+}
